@@ -4,11 +4,16 @@ version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
 authors = [
-    { name = "Ioannis Serafim", email = "ioannis.seraifm@outlook.com" }
+    { name = "Ioannis Serafim", email = "ioannis.serafim@outlook.com" }
 ]
 requires-python = ">=3.12"
 dependencies = [
     "fastapi[standard]>=0.168.4",
+    "numpy>=2.5.5",
+    "openmeteo-requests>=1.7.6",
+    "pandas>=3.1.2",
+    "requests-cache>=1.4.0",
+    "retry-requests>=2.0.0",
 ]
 
 [project.scripts]

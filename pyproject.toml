@@ -9,6 +9,7 @@ authors = [
 requires-python = ">=3.12"
 dependencies = [
     "fastapi[standard]>=0.168.4",
+    "ipykernel>=7.4.0",
     "numpy>=2.5.5",
     "openmeteo-requests>=1.7.6",
     "pandas>=3.1.2",

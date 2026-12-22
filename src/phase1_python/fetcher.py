@@ -22,3 +22,12 @@ if os.path.exists(path):
             if "GEOCODING_API=" in row:
                 GEOCODING_API = row.split("=")[1].strip()
 
+params = {
+    "name": "Pforzheim",
+    "count": 1,
+    "language": "de",
+    "format": "json"
+}
+
+response = openmeteo.weather_api(GEOCODING_API, params=params)
+daten = response.json()
